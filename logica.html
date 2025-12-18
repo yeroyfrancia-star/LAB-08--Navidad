@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        const focos = ["verde", "blanco", "blanco", "verde", "rojo", "verde", "rojo", "blanco"];
+
+
+let verdes = 0;
+let blancos = 0;
+let rojos = 0;
+
+
+focos.forEach(foco => {
+
+    if (foco == "verde") {
+        verdes++;
+    }
+
+    if (foco == "blanco") {
+        blancos++;
+    }
+
+    if (foco == "rojo") {
+        rojos++;
+    }
+
+});
+
+
+console.log("Focos verdes: " + verdes);
+console.log("Focos blancos: " + blancos);
+console.log("Focos rojos: " + rojos); 
+
+
+    </script>
+</body>
+</html>

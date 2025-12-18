@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background-color: #c62828;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* CONTENEDOR */
+.container {
+  padding: 30px;
+}
+
+/* TARJETAS */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

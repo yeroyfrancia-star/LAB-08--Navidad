@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: lightblue;
+}
+
+/* SECTION 1 */
+.top {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #eee;
+  padding: 10px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap; /* CLAVE */
+  gap: 10px;
+}
+
+.card {
+  width: 400px;
+  height: 400px;
+  background: lightcoral;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  background: lightgray;
+  padding: 10px;
+}
